@@ -1,0 +1,2 @@
+# Runtime dependencies for the narrative corpus tooling.
+jsonschema>=4.21,<5
