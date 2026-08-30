@@ -19,7 +19,8 @@ FOLD_DIR = REPO_ROOT / "My_Project" / "Data" / "experiment_ready" / "folds"
 MANIFEST_DIR = REPO_ROOT / "My_Project" / "Data" / "experiment_ready" / "manifests"
 
 EXCLUDED = {"N40"}
-EXPERT_HOLDOUT_EXPECTED = {"N01", "N02", "N03", "N04", "N14"}
+# PROVISIONAL ONLY — must be verified from Annotation/Bahzad Annotations/ when available
+EXPERT_HOLDOUT_PROVISIONAL = {"N01", "N02", "N03", "N04", "N14"}
 N05_FAMILY = {"N05A", "N05B", "N05C", "N05D", "N05E", "N05F"}
 FOLD_SEED = 42
 N_FOLDS = 5
@@ -81,6 +82,8 @@ def create_snapshot(corpus: list[dict[str, Any]], expert_holdout: set[str]) -> d
 
     return {
         "snapshot_id": snapshot_id,
+        "status": "PROVISIONAL",
+        "corpus_label": "CURRENTLY AVAILABLE PUBLIC-SAFE CORPUS",
         "protocol_version": "1.3",
         "ontology_version": "sabr_emotion_hierarchy_v1",
         "mapping_version": "RESEARCHER_RAW_TO_SABR_v1",
@@ -95,7 +98,11 @@ def create_snapshot(corpus: list[dict[str, Any]], expert_holdout: set[str]) -> d
         },
         "excluded_narratives": sorted(EXCLUDED),
         "expert_holdout_narratives": sorted(expert_holdout),
-        "expert_holdout_note": "Holdout set pending Bahzad annotation audit; using expected set",
+        "expert_holdout_status": "PROVISIONAL — not verified against Bahzad source",
+        "expert_holdout_note": (
+            "Holdout narratives are PLACEHOLDER until Annotation/Bahzad Annotations/ "
+            "is synced and audited. Do NOT treat as final."
+        ),
         "modality_counts": {"written_text": written_spans, "video_spoken": video_spans},
         "annotation_authority_counts": {
             "researcher_silver": len(all_spans),
@@ -146,9 +153,13 @@ def generate_folds(snapshot: dict[str, Any], expert_holdout: set[str]) -> dict[s
 
     return {
         "fold_config_id": f"folds_{snapshot['snapshot_id']}",
+        "status": "PROVISIONAL",
+        "final_methodological_folds": False,
+        "regenerate_required_after": "Bahzad expert source sync and holdout verification",
         "seed": FOLD_SEED,
         "n_folds": N_FOLDS,
         "expert_holdout_narratives": sorted(expert_holdout),
+        "expert_holdout_status": "PROVISIONAL — not verified against Bahzad source",
         "expert_holdout_span_ids": sorted(holdout_spans),
         "folds": folds,
         "leakage_checks": {
@@ -167,7 +178,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     corpus = load_corpus(args.corpus_dir)
-    expert_holdout = EXPERT_HOLDOUT_EXPECTED  # pending Bahzad audit
+    expert_holdout = EXPERT_HOLDOUT_PROVISIONAL
     snapshot = create_snapshot(corpus, expert_holdout)
     folds = generate_folds(snapshot, expert_holdout)
 

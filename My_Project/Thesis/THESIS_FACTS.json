@@ -45,10 +45,40 @@
       "date_checked": "2026-08-30"
     },
     {
+      "fact": "corpus_label",
+      "value": "CURRENTLY AVAILABLE PUBLIC-SAFE CORPUS",
+      "source": "repository audit",
+      "verification_status": "VERIFIED",
+      "date_checked": "2026-08-30"
+    },
+    {
+      "fact": "unknown_gender_primary_matches",
+      "value": 0,
+      "source": "unknown_gender_audit.py (249 spans scanned)",
+      "verification_status": "VERIFIED",
+      "date_checked": "2026-08-30"
+    },
+    {
+      "fact": "corpus_wide_anger_resilience_hits",
+      "value": 12,
+      "source": "unknown_gender_audit.py",
+      "note": "Any gender; not primary matches",
+      "verification_status": "VERIFIED",
+      "date_checked": "2026-08-30"
+    },
+    {
+      "fact": "folds_status",
+      "value": "PROVISIONAL",
+      "source": "PROVISIONAL_NOTICE.md",
+      "verification_status": "VERIFIED",
+      "date_checked": "2026-08-30"
+    },
+    {
       "fact": "bahzad_expert_units",
       "value": "19 (14 atomic + 5 merged)",
       "source": "Protocol v1.3",
-      "verification_status": "PENDING_SUPERVISOR",
+      "verification_status": "BLOCKED",
+      "note": "Cannot verify — Bahzad source not in repo",
       "date_checked": "2026-08-30"
     },
     {

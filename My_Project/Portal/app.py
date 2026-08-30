@@ -1,4 +1,9 @@
-"""Annotation portal with expert validated export support."""
+"""LOCAL PREPARATION UTILITY — not the canonical annotation portal.
+
+Canonical portal expected at: Annotation/sabr-annotation-portal/ (not in this repo).
+Integrate validated-export into canonical portal when private workspace is synced.
+See My_Project/Portal/README.md.
+"""
 
 from __future__ import annotations
 
