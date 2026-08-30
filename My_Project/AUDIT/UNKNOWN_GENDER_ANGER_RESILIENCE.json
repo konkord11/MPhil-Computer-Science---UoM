@@ -1,0 +1,12 @@
+{
+  "audit_timestamp": "2026-08-30T08:55:00Z",
+  "corpus_dir": "/workspace/Narratives_Transcriptions_Public_GitHub",
+  "totals": {
+    "narratives_scanned": 48,
+    "spans_scanned": 2,
+    "matches": 0,
+    "ambiguous_matches": 0,
+    "false_positives": 0
+  },
+  "matches": []
+}

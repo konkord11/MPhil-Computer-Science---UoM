@@ -1,0 +1,13 @@
+{
+  "registry_version": "1.0.0",
+  "expert_id": "EXP001",
+  "created_at": "2026-08-30T08:55:00Z",
+  "note": "No exports succeeded — Bahzad expert annotations not present in repository. Pipeline tested with unit tests using mock data.",
+  "exports": [],
+  "summary": {
+    "total_source_narratives": 48,
+    "expert_annotations_found": 0,
+    "exports_succeeded": 0,
+    "exports_blocked": 48
+  }
+}

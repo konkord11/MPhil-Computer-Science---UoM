@@ -1,0 +1,69 @@
+{
+  "facts": [
+    {
+      "fact": "core_research_spans",
+      "value": 249,
+      "source": "corpus_report.py / data_gate.py",
+      "source_file": "Narratives_Transcriptions_Public_GitHub/",
+      "verification_status": "VERIFIED",
+      "date_checked": "2026-08-30"
+    },
+    {
+      "fact": "narrative_units",
+      "value": 48,
+      "source": "corpus_report.py",
+      "source_file": "Narratives_Transcriptions_Public_GitHub/",
+      "verification_status": "VERIFIED",
+      "date_checked": "2026-08-30"
+    },
+    {
+      "fact": "N40_excluded",
+      "value": true,
+      "source": "data_gate.py",
+      "verification_status": "VERIFIED",
+      "date_checked": "2026-08-30"
+    },
+    {
+      "fact": "N20_included",
+      "value": true,
+      "source": "data_gate.py",
+      "verification_status": "VERIFIED",
+      "date_checked": "2026-08-30"
+    },
+    {
+      "fact": "written_spans",
+      "value": 27,
+      "source": "data_gate.py",
+      "verification_status": "VERIFIED",
+      "date_checked": "2026-08-30"
+    },
+    {
+      "fact": "video_origin_spans",
+      "value": 222,
+      "source": "data_gate.py",
+      "verification_status": "VERIFIED",
+      "date_checked": "2026-08-30"
+    },
+    {
+      "fact": "bahzad_expert_units",
+      "value": "19 (14 atomic + 5 merged)",
+      "source": "Protocol v1.3",
+      "verification_status": "PENDING_SUPERVISOR",
+      "date_checked": "2026-08-30"
+    },
+    {
+      "fact": "model_comparison_results",
+      "value": null,
+      "source": "experiments not run",
+      "verification_status": "PENDING_EXPERIMENT",
+      "date_checked": "2026-08-30"
+    },
+    {
+      "fact": "media_framing_comparison",
+      "value": "BLOCKED — NO VALID MATCHED MEDIA CORPUS",
+      "source": "Protocol v1.3 section 60",
+      "verification_status": "DO_NOT_USE",
+      "date_checked": "2026-08-30"
+    }
+  ]
+}

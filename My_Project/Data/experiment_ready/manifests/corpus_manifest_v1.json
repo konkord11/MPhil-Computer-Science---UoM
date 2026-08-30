@@ -1,0 +1,15 @@
+{
+  "manifest_version": "1.0.0",
+  "snapshot": "snapshot_v1_20260830_085544.json",
+  "folds": "folds_snapshot_v1_20260830_085544.json",
+  "excluded": [
+    "N40"
+  ],
+  "expert_holdout": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N14"
+  ]
+}

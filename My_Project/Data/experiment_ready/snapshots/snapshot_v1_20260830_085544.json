@@ -1,0 +1,1082 @@
+{
+  "snapshot_id": "snapshot_v1_20260830_085544",
+  "protocol_version": "1.3",
+  "ontology_version": "sabr_emotion_hierarchy_v1",
+  "mapping_version": "RESEARCHER_RAW_TO_SABR_v1",
+  "data_version": "public_github_corpus_2026-08",
+  "creation_timestamp": "2026-08-30T08:55:44.913812+00:00",
+  "corpus_counts": {
+    "core_research_spans": 249,
+    "narrative_units": 48,
+    "researcher_silver_spans": 249,
+    "written_spans": 27,
+    "video_origin_spans": 222
+  },
+  "excluded_narratives": [
+    "N40"
+  ],
+  "expert_holdout_narratives": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N14"
+  ],
+  "expert_holdout_note": "Holdout set pending Bahzad annotation audit; using expected set",
+  "modality_counts": {
+    "written_text": 27,
+    "video_spoken": 222
+  },
+  "annotation_authority_counts": {
+    "researcher_silver": 249,
+    "expert_validated": "BLOCKED — expert data not in repo"
+  },
+  "narrative_ids": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05A",
+    "N05B",
+    "N05C",
+    "N05D",
+    "N05E",
+    "N05F",
+    "N06",
+    "N07",
+    "N08",
+    "N09",
+    "N10",
+    "N11",
+    "N12",
+    "N13",
+    "N14",
+    "N15",
+    "N16",
+    "N17",
+    "N18",
+    "N19",
+    "N20",
+    "N21",
+    "N22",
+    "N23",
+    "N24",
+    "N25",
+    "N26",
+    "N27",
+    "N28",
+    "N29",
+    "N30",
+    "N31",
+    "N32",
+    "N33",
+    "N34",
+    "N35",
+    "N36",
+    "N37",
+    "N38",
+    "N39",
+    "N41",
+    "N42",
+    "N43",
+    "N44"
+  ],
+  "spans": [
+    {
+      "span_id": "Narrative01_s01",
+      "narrative_id": "N01"
+    },
+    {
+      "span_id": "Narrative01_s02",
+      "narrative_id": "N01"
+    },
+    {
+      "span_id": "Narrative01_s03",
+      "narrative_id": "N01"
+    },
+    {
+      "span_id": "Narrative01_s04",
+      "narrative_id": "N01"
+    },
+    {
+      "span_id": "Narrative01_s05",
+      "narrative_id": "N01"
+    },
+    {
+      "span_id": "Narrative01_s06",
+      "narrative_id": "N01"
+    },
+    {
+      "span_id": "Narrative01_s07",
+      "narrative_id": "N01"
+    },
+    {
+      "span_id": "Narrative02_seg01",
+      "narrative_id": "N02"
+    },
+    {
+      "span_id": "Narrative02_seg02",
+      "narrative_id": "N02"
+    },
+    {
+      "span_id": "Narrative03_seg01",
+      "narrative_id": "N03"
+    },
+    {
+      "span_id": "Narrative03_seg02",
+      "narrative_id": "N03"
+    },
+    {
+      "span_id": "Narrative03_seg03",
+      "narrative_id": "N03"
+    },
+    {
+      "span_id": "Narrative04_seg01",
+      "narrative_id": "N04"
+    },
+    {
+      "span_id": "Narrative04_seg02",
+      "narrative_id": "N04"
+    },
+    {
+      "span_id": "Narrative05A_seg01",
+      "narrative_id": "N05A"
+    },
+    {
+      "span_id": "Narrative05A_seg02",
+      "narrative_id": "N05A"
+    },
+    {
+      "span_id": "Narrative05A_seg03",
+      "narrative_id": "N05A"
+    },
+    {
+      "span_id": "Narrative05A_seg04",
+      "narrative_id": "N05A"
+    },
+    {
+      "span_id": "Narrative05B_seg01",
+      "narrative_id": "N05B"
+    },
+    {
+      "span_id": "Narrative05B_seg02",
+      "narrative_id": "N05B"
+    },
+    {
+      "span_id": "Narrative05B_seg03",
+      "narrative_id": "N05B"
+    },
+    {
+      "span_id": "Narrative05B_seg04",
+      "narrative_id": "N05B"
+    },
+    {
+      "span_id": "Narrative05C_seg01",
+      "narrative_id": "N05C"
+    },
+    {
+      "span_id": "Narrative05C_seg02",
+      "narrative_id": "N05C"
+    },
+    {
+      "span_id": "Narrative05C_seg03",
+      "narrative_id": "N05C"
+    },
+    {
+      "span_id": "N05D_seg01",
+      "narrative_id": "N05D"
+    },
+    {
+      "span_id": "N05D_seg02",
+      "narrative_id": "N05D"
+    },
+    {
+      "span_id": "N05E_seg01",
+      "narrative_id": "N05E"
+    },
+    {
+      "span_id": "N05E_seg02",
+      "narrative_id": "N05E"
+    },
+    {
+      "span_id": "N05E_seg03",
+      "narrative_id": "N05E"
+    },
+    {
+      "span_id": "N05F_seg01",
+      "narrative_id": "N05F"
+    },
+    {
+      "span_id": "N05F_seg02",
+      "narrative_id": "N05F"
+    },
+    {
+      "span_id": "N05F_seg03",
+      "narrative_id": "N05F"
+    },
+    {
+      "span_id": "Narrative06_seg01",
+      "narrative_id": "N06"
+    },
+    {
+      "span_id": "Narrative06_seg02",
+      "narrative_id": "N06"
+    },
+    {
+      "span_id": "Narrative06_seg03",
+      "narrative_id": "N06"
+    },
+    {
+      "span_id": "Narrative06_seg04",
+      "narrative_id": "N06"
+    },
+    {
+      "span_id": "Narrative06_seg05",
+      "narrative_id": "N06"
+    },
+    {
+      "span_id": "Narrative06_seg06",
+      "narrative_id": "N06"
+    },
+    {
+      "span_id": "Narrative07_seg01",
+      "narrative_id": "N07"
+    },
+    {
+      "span_id": "Narrative07_seg02",
+      "narrative_id": "N07"
+    },
+    {
+      "span_id": "Narrative07_seg03",
+      "narrative_id": "N07"
+    },
+    {
+      "span_id": "Narrative07_seg04",
+      "narrative_id": "N07"
+    },
+    {
+      "span_id": "Narrative07_seg05",
+      "narrative_id": "N07"
+    },
+    {
+      "span_id": "Narrative07_seg06",
+      "narrative_id": "N07"
+    },
+    {
+      "span_id": "Narrative07_seg07",
+      "narrative_id": "N07"
+    },
+    {
+      "span_id": "Narrative08_seg01",
+      "narrative_id": "N08"
+    },
+    {
+      "span_id": "Narrative08_seg02",
+      "narrative_id": "N08"
+    },
+    {
+      "span_id": "Narrative08_seg03",
+      "narrative_id": "N08"
+    },
+    {
+      "span_id": "Narrative08_seg04",
+      "narrative_id": "N08"
+    },
+    {
+      "span_id": "Narrative08_seg05",
+      "narrative_id": "N08"
+    },
+    {
+      "span_id": "Narrative08_seg06",
+      "narrative_id": "N08"
+    },
+    {
+      "span_id": "N09_s01",
+      "narrative_id": "N09"
+    },
+    {
+      "span_id": "N09_s02",
+      "narrative_id": "N09"
+    },
+    {
+      "span_id": "N09_s03",
+      "narrative_id": "N09"
+    },
+    {
+      "span_id": "N09_s04",
+      "narrative_id": "N09"
+    },
+    {
+      "span_id": "N09_s05",
+      "narrative_id": "N09"
+    },
+    {
+      "span_id": "N10_s01",
+      "narrative_id": "N10"
+    },
+    {
+      "span_id": "N10_s02",
+      "narrative_id": "N10"
+    },
+    {
+      "span_id": "N10_s03",
+      "narrative_id": "N10"
+    },
+    {
+      "span_id": "N10_s04",
+      "narrative_id": "N10"
+    },
+    {
+      "span_id": "N10_s05",
+      "narrative_id": "N10"
+    },
+    {
+      "span_id": "N11_s01",
+      "narrative_id": "N11"
+    },
+    {
+      "span_id": "Narrative11_s02",
+      "narrative_id": "N11"
+    },
+    {
+      "span_id": "Narrative11_s03",
+      "narrative_id": "N11"
+    },
+    {
+      "span_id": "Narrative11_s04",
+      "narrative_id": "N11"
+    },
+    {
+      "span_id": "N11_s05",
+      "narrative_id": "N11"
+    },
+    {
+      "span_id": "Narrative12_s00",
+      "narrative_id": "N12"
+    },
+    {
+      "span_id": "Narrative12_s01",
+      "narrative_id": "N12"
+    },
+    {
+      "span_id": "Narrative12_s02",
+      "narrative_id": "N12"
+    },
+    {
+      "span_id": "Narrative12_s03",
+      "narrative_id": "N12"
+    },
+    {
+      "span_id": "Narrative12_s04",
+      "narrative_id": "N12"
+    },
+    {
+      "span_id": "Narrative12_s05",
+      "narrative_id": "N12"
+    },
+    {
+      "span_id": "Narrative12_s06",
+      "narrative_id": "N12"
+    },
+    {
+      "span_id": "Narrative12_s07",
+      "narrative_id": "N12"
+    },
+    {
+      "span_id": "Narrative12_s08",
+      "narrative_id": "N12"
+    },
+    {
+      "span_id": "Narrative_Ahmed_AidSite_s01",
+      "narrative_id": "N13"
+    },
+    {
+      "span_id": "Narrative_Ahmed_AidSite_s02",
+      "narrative_id": "N13"
+    },
+    {
+      "span_id": "Narrative_Ahmed_AidSite_s03",
+      "narrative_id": "N13"
+    },
+    {
+      "span_id": "Narrative_Ahmed_AidSite_s04",
+      "narrative_id": "N13"
+    },
+    {
+      "span_id": "Narrative_Ahmed_AidSite_s05",
+      "narrative_id": "N13"
+    },
+    {
+      "span_id": "Narrative_Ahmed_AidSite_s06",
+      "narrative_id": "N13"
+    },
+    {
+      "span_id": "Narrative_Ahmed_AidSite_s07",
+      "narrative_id": "N13"
+    },
+    {
+      "span_id": "Narrative_Ahmed_AidSite_s08",
+      "narrative_id": "N13"
+    },
+    {
+      "span_id": "Narrative14_s01",
+      "narrative_id": "N14"
+    },
+    {
+      "span_id": "Narrative14_s02",
+      "narrative_id": "N14"
+    },
+    {
+      "span_id": "Narrative14_s03",
+      "narrative_id": "N14"
+    },
+    {
+      "span_id": "Narrative14_s04",
+      "narrative_id": "N14"
+    },
+    {
+      "span_id": "Narrative14_s05",
+      "narrative_id": "N14"
+    },
+    {
+      "span_id": "Narrative15_s01",
+      "narrative_id": "N15"
+    },
+    {
+      "span_id": "Narrative15_s02",
+      "narrative_id": "N15"
+    },
+    {
+      "span_id": "Narrative15_s03",
+      "narrative_id": "N15"
+    },
+    {
+      "span_id": "Narrative15_s04",
+      "narrative_id": "N15"
+    },
+    {
+      "span_id": "Narrative15_s05",
+      "narrative_id": "N15"
+    },
+    {
+      "span_id": "Narrative15_s06",
+      "narrative_id": "N15"
+    },
+    {
+      "span_id": "Narrative15_s07",
+      "narrative_id": "N15"
+    },
+    {
+      "span_id": "Narrative15_s08",
+      "narrative_id": "N15"
+    },
+    {
+      "span_id": "Narrative15_s09",
+      "narrative_id": "N15"
+    },
+    {
+      "span_id": "Narrative15_s10",
+      "narrative_id": "N15"
+    },
+    {
+      "span_id": "Narrative15_s11",
+      "narrative_id": "N15"
+    },
+    {
+      "span_id": "Narrative16_s01",
+      "narrative_id": "N16"
+    },
+    {
+      "span_id": "Narrative16_s02",
+      "narrative_id": "N16"
+    },
+    {
+      "span_id": "Narrative16_s03",
+      "narrative_id": "N16"
+    },
+    {
+      "span_id": "Narrative16_s04",
+      "narrative_id": "N16"
+    },
+    {
+      "span_id": "Narrative16_s05",
+      "narrative_id": "N16"
+    },
+    {
+      "span_id": "Narrative16_s06",
+      "narrative_id": "N16"
+    },
+    {
+      "span_id": "Narrative16_s07",
+      "narrative_id": "N16"
+    },
+    {
+      "span_id": "Narrative16_s08",
+      "narrative_id": "N16"
+    },
+    {
+      "span_id": "Narrative16_s09",
+      "narrative_id": "N16"
+    },
+    {
+      "span_id": "Narrative17_s01",
+      "narrative_id": "N17"
+    },
+    {
+      "span_id": "Narrative17_s02",
+      "narrative_id": "N17"
+    },
+    {
+      "span_id": "Narrative17_s03",
+      "narrative_id": "N17"
+    },
+    {
+      "span_id": "Narrative17_s04",
+      "narrative_id": "N17"
+    },
+    {
+      "span_id": "Narrative17_s05",
+      "narrative_id": "N17"
+    },
+    {
+      "span_id": "Narrative17_s06",
+      "narrative_id": "N17"
+    },
+    {
+      "span_id": "Narrative18_s00",
+      "narrative_id": "N18"
+    },
+    {
+      "span_id": "Narrative18_s01",
+      "narrative_id": "N18"
+    },
+    {
+      "span_id": "Narrative18_s02",
+      "narrative_id": "N18"
+    },
+    {
+      "span_id": "Narrative18_s03",
+      "narrative_id": "N18"
+    },
+    {
+      "span_id": "N19_s01",
+      "narrative_id": "N19"
+    },
+    {
+      "span_id": "N19_s02",
+      "narrative_id": "N19"
+    },
+    {
+      "span_id": "N19_s03",
+      "narrative_id": "N19"
+    },
+    {
+      "span_id": "N19_s04",
+      "narrative_id": "N19"
+    },
+    {
+      "span_id": "N19_s05",
+      "narrative_id": "N19"
+    },
+    {
+      "span_id": "N19_s06",
+      "narrative_id": "N19"
+    },
+    {
+      "span_id": "N19_s07",
+      "narrative_id": "N19"
+    },
+    {
+      "span_id": "Narrative20_s01",
+      "narrative_id": "N20"
+    },
+    {
+      "span_id": "Narrative20_s02",
+      "narrative_id": "N20"
+    },
+    {
+      "span_id": "Narrative20_s03",
+      "narrative_id": "N20"
+    },
+    {
+      "span_id": "Narrative20_s04",
+      "narrative_id": "N20"
+    },
+    {
+      "span_id": "Narrative21_s01",
+      "narrative_id": "N21"
+    },
+    {
+      "span_id": "Narrative21_s02",
+      "narrative_id": "N21"
+    },
+    {
+      "span_id": "Narrative21_s03",
+      "narrative_id": "N21"
+    },
+    {
+      "span_id": "Narrative21_s04",
+      "narrative_id": "N21"
+    },
+    {
+      "span_id": "Narrative21_s05",
+      "narrative_id": "N21"
+    },
+    {
+      "span_id": "Narrative21_s06",
+      "narrative_id": "N21"
+    },
+    {
+      "span_id": "Narrative21_s07",
+      "narrative_id": "N21"
+    },
+    {
+      "span_id": "Narrative21_s08",
+      "narrative_id": "N21"
+    },
+    {
+      "span_id": "Narrative22_s00",
+      "narrative_id": "N22"
+    },
+    {
+      "span_id": "Narrative22_s01",
+      "narrative_id": "N22"
+    },
+    {
+      "span_id": "Narrative22_s02",
+      "narrative_id": "N22"
+    },
+    {
+      "span_id": "Narrative22_s03",
+      "narrative_id": "N22"
+    },
+    {
+      "span_id": "Narrative23_s01",
+      "narrative_id": "N23"
+    },
+    {
+      "span_id": "Narrative23_s02",
+      "narrative_id": "N23"
+    },
+    {
+      "span_id": "Narrative23_s03",
+      "narrative_id": "N23"
+    },
+    {
+      "span_id": "Narrative23_s04",
+      "narrative_id": "N23"
+    },
+    {
+      "span_id": "Narrative23_s05",
+      "narrative_id": "N23"
+    },
+    {
+      "span_id": "Narrative23_s06",
+      "narrative_id": "N23"
+    },
+    {
+      "span_id": "Narrative23_s07",
+      "narrative_id": "N23"
+    },
+    {
+      "span_id": "Narrative23_s08",
+      "narrative_id": "N23"
+    },
+    {
+      "span_id": "Narrative23_s09",
+      "narrative_id": "N23"
+    },
+    {
+      "span_id": "N24_s01",
+      "narrative_id": "N24"
+    },
+    {
+      "span_id": "N24_s02",
+      "narrative_id": "N24"
+    },
+    {
+      "span_id": "N24_s03",
+      "narrative_id": "N24"
+    },
+    {
+      "span_id": "N24_s04",
+      "narrative_id": "N24"
+    },
+    {
+      "span_id": "N24_s05",
+      "narrative_id": "N24"
+    },
+    {
+      "span_id": "N24_s06",
+      "narrative_id": "N24"
+    },
+    {
+      "span_id": "N25_s01",
+      "narrative_id": "N25"
+    },
+    {
+      "span_id": "N25_s02",
+      "narrative_id": "N25"
+    },
+    {
+      "span_id": "N25_s03",
+      "narrative_id": "N25"
+    },
+    {
+      "span_id": "N25_s04",
+      "narrative_id": "N25"
+    },
+    {
+      "span_id": "N25_s05",
+      "narrative_id": "N25"
+    },
+    {
+      "span_id": "N25_s06",
+      "narrative_id": "N25"
+    },
+    {
+      "span_id": "N25_s07",
+      "narrative_id": "N25"
+    },
+    {
+      "span_id": "N25_s08",
+      "narrative_id": "N25"
+    },
+    {
+      "span_id": "N26_s01",
+      "narrative_id": "N26"
+    },
+    {
+      "span_id": "N26_s02",
+      "narrative_id": "N26"
+    },
+    {
+      "span_id": "N27_s01",
+      "narrative_id": "N27"
+    },
+    {
+      "span_id": "N27_s02",
+      "narrative_id": "N27"
+    },
+    {
+      "span_id": "N27_s03",
+      "narrative_id": "N27"
+    },
+    {
+      "span_id": "N27_s04",
+      "narrative_id": "N27"
+    },
+    {
+      "span_id": "N27_s05",
+      "narrative_id": "N27"
+    },
+    {
+      "span_id": "N27_s06",
+      "narrative_id": "N27"
+    },
+    {
+      "span_id": "N28_s01",
+      "narrative_id": "N28"
+    },
+    {
+      "span_id": "N28_s02",
+      "narrative_id": "N28"
+    },
+    {
+      "span_id": "N28_s03",
+      "narrative_id": "N28"
+    },
+    {
+      "span_id": "N28_s04",
+      "narrative_id": "N28"
+    },
+    {
+      "span_id": "Narrative29_s01",
+      "narrative_id": "N29"
+    },
+    {
+      "span_id": "Narrative29_s02",
+      "narrative_id": "N29"
+    },
+    {
+      "span_id": "Narrative29_s03",
+      "narrative_id": "N29"
+    },
+    {
+      "span_id": "Narrative29_s04",
+      "narrative_id": "N29"
+    },
+    {
+      "span_id": "Narrative29_s05",
+      "narrative_id": "N29"
+    },
+    {
+      "span_id": "Narrative29_s06",
+      "narrative_id": "N29"
+    },
+    {
+      "span_id": "Narrative29_s07",
+      "narrative_id": "N29"
+    },
+    {
+      "span_id": "Narrative30_s01",
+      "narrative_id": "N30"
+    },
+    {
+      "span_id": "Narrative30_s02",
+      "narrative_id": "N30"
+    },
+    {
+      "span_id": "Narrative30_s03",
+      "narrative_id": "N30"
+    },
+    {
+      "span_id": "Narrative30_s04",
+      "narrative_id": "N30"
+    },
+    {
+      "span_id": "Narrative30_s05",
+      "narrative_id": "N30"
+    },
+    {
+      "span_id": "Narrative30_s06",
+      "narrative_id": "N30"
+    },
+    {
+      "span_id": "Narrative30_s07",
+      "narrative_id": "N30"
+    },
+    {
+      "span_id": "Narrative31_s01",
+      "narrative_id": "N31"
+    },
+    {
+      "span_id": "Narrative31_s02",
+      "narrative_id": "N31"
+    },
+    {
+      "span_id": "Narrative31_s03",
+      "narrative_id": "N31"
+    },
+    {
+      "span_id": "Narrative31_s04",
+      "narrative_id": "N31"
+    },
+    {
+      "span_id": "Narrative31_s05",
+      "narrative_id": "N31"
+    },
+    {
+      "span_id": "Narrative31_s06",
+      "narrative_id": "N31"
+    },
+    {
+      "span_id": "Narrative32_s01",
+      "narrative_id": "N32"
+    },
+    {
+      "span_id": "Narrative32_s02",
+      "narrative_id": "N32"
+    },
+    {
+      "span_id": "Narrative32_s03",
+      "narrative_id": "N32"
+    },
+    {
+      "span_id": "Narrative32_s04",
+      "narrative_id": "N32"
+    },
+    {
+      "span_id": "Narrative32_s05",
+      "narrative_id": "N32"
+    },
+    {
+      "span_id": "Narrative32_s06",
+      "narrative_id": "N32"
+    },
+    {
+      "span_id": "N33_s01",
+      "narrative_id": "N33"
+    },
+    {
+      "span_id": "N33_s02",
+      "narrative_id": "N33"
+    },
+    {
+      "span_id": "N33_s03",
+      "narrative_id": "N33"
+    },
+    {
+      "span_id": "N33_s04",
+      "narrative_id": "N33"
+    },
+    {
+      "span_id": "N33_s05",
+      "narrative_id": "N33"
+    },
+    {
+      "span_id": "N34_s01",
+      "narrative_id": "N34"
+    },
+    {
+      "span_id": "N34_s02",
+      "narrative_id": "N34"
+    },
+    {
+      "span_id": "N34_s03",
+      "narrative_id": "N34"
+    },
+    {
+      "span_id": "N34_s04",
+      "narrative_id": "N34"
+    },
+    {
+      "span_id": "N34_s05",
+      "narrative_id": "N34"
+    },
+    {
+      "span_id": "Narrative35_s01",
+      "narrative_id": "N35"
+    },
+    {
+      "span_id": "Narrative35_s02",
+      "narrative_id": "N35"
+    },
+    {
+      "span_id": "Narrative35_s03",
+      "narrative_id": "N35"
+    },
+    {
+      "span_id": "Narrative35_s04",
+      "narrative_id": "N35"
+    },
+    {
+      "span_id": "Narrative35_s05",
+      "narrative_id": "N35"
+    },
+    {
+      "span_id": "Narrative35_s06",
+      "narrative_id": "N35"
+    },
+    {
+      "span_id": "Narrative36_s01",
+      "narrative_id": "N36"
+    },
+    {
+      "span_id": "Narrative36_s02",
+      "narrative_id": "N36"
+    },
+    {
+      "span_id": "Narrative36_s03",
+      "narrative_id": "N36"
+    },
+    {
+      "span_id": "Narrative36_s04",
+      "narrative_id": "N36"
+    },
+    {
+      "span_id": "Narrative36_s05",
+      "narrative_id": "N36"
+    },
+    {
+      "span_id": "Narrative36_s06",
+      "narrative_id": "N36"
+    },
+    {
+      "span_id": "N37_s01",
+      "narrative_id": "N37"
+    },
+    {
+      "span_id": "N37_s02",
+      "narrative_id": "N37"
+    },
+    {
+      "span_id": "N37_s03",
+      "narrative_id": "N37"
+    },
+    {
+      "span_id": "N37_s04",
+      "narrative_id": "N37"
+    },
+    {
+      "span_id": "N37_s05",
+      "narrative_id": "N37"
+    },
+    {
+      "span_id": "N37_s06",
+      "narrative_id": "N37"
+    },
+    {
+      "span_id": "N38_s01",
+      "narrative_id": "N38"
+    },
+    {
+      "span_id": "N38_s02",
+      "narrative_id": "N38"
+    },
+    {
+      "span_id": "N38_s03",
+      "narrative_id": "N38"
+    },
+    {
+      "span_id": "N38_s04",
+      "narrative_id": "N38"
+    },
+    {
+      "span_id": "N38_s05",
+      "narrative_id": "N38"
+    },
+    {
+      "span_id": "Narrative39_s01",
+      "narrative_id": "N39"
+    },
+    {
+      "span_id": "Narrative39_s02",
+      "narrative_id": "N39"
+    },
+    {
+      "span_id": "Narrative39_s03",
+      "narrative_id": "N39"
+    },
+    {
+      "span_id": "Narrative41_s01",
+      "narrative_id": "N41"
+    },
+    {
+      "span_id": "Narrative42_s01",
+      "narrative_id": "N42"
+    },
+    {
+      "span_id": "Narrative42_s02",
+      "narrative_id": "N42"
+    },
+    {
+      "span_id": "Narrative42_s03",
+      "narrative_id": "N42"
+    },
+    {
+      "span_id": "Narrative42_s04",
+      "narrative_id": "N42"
+    },
+    {
+      "span_id": "Narrative42_s05",
+      "narrative_id": "N42"
+    },
+    {
+      "span_id": "Narrative43_s01",
+      "narrative_id": "N43"
+    },
+    {
+      "span_id": "Narrative44_s01",
+      "narrative_id": "N44"
+    },
+    {
+      "span_id": "Narrative44_s02",
+      "narrative_id": "N44"
+    },
+    {
+      "span_id": "Narrative44_s03",
+      "narrative_id": "N44"
+    }
+  ]
+}
