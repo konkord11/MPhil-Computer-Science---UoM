@@ -1,0 +1,28 @@
+{
+  "mapping_id": "BAHZAD_RAW_TO_SABR_v1",
+  "version": "1.0.0",
+  "authority": "expert",
+  "description": "Direct mappings from Bahzad expert raw labels to SABR_AFFECT_ONTOLOGY_v1",
+  "approved_direct_mappings": {
+    "grief": "grief_sadness",
+    "despair": "hopelessness_despair",
+    "shock": "shock",
+    "fear": "fear_anxiety",
+    "anger": "anger_indignation",
+    "controlled anger": "anger_indignation",
+    "moral outrage": "anger_indignation",
+    "steadfast resolve": "resilience_coping",
+    "hope": "hope",
+    "numbness": "numbness_freeze",
+    "tender sorrow": "grief_sadness"
+  },
+  "unresolved_preserve_raw": [
+    "uncertainty",
+    "protective concern",
+    "devotional calm",
+    "humour under threat",
+    "pride",
+    "resigned_resilience"
+  ],
+  "notes": "Never silently force unresolved values into arbitrary categories."
+}

@@ -1,0 +1,36 @@
+{
+  "mapping_id": "RESEARCHER_RAW_TO_SABR_v1",
+  "version": "1.0.0",
+  "authority": "researcher_silver",
+  "description": "Direct mappings from researcher raw labels to SABR_AFFECT_ONTOLOGY_v1",
+  "approved_direct_mappings": {
+    "grief": "grief_sadness",
+    "grief_sadness": "grief_sadness",
+    "despair": "hopelessness_despair",
+    "despair_hopelessness": "hopelessness_despair",
+    "shock": "shock",
+    "fear": "fear_anxiety",
+    "fear_anxiety": "fear_anxiety",
+    "anger": "anger_indignation",
+    "anger_indignation": "anger_indignation",
+    "controlled anger": "anger_indignation",
+    "moral outrage": "anger_indignation",
+    "steadfast resolve": "resilience_coping",
+    "resigned_resilience": "resilience_coping",
+    "hope": "hope",
+    "numbness": "numbness_freeze",
+    "tender sorrow": "grief_sadness",
+    "confusion_disorientation": "confusion_disorientation",
+    "exhaustion_overwhelm": "exhaustion_overwhelm",
+    "devotional_resolve": "devotional_resolve",
+    "physical_exhaustion": "exhaustion_overwhelm"
+  },
+  "unresolved_preserve_raw": [
+    "uncertainty",
+    "protective concern",
+    "devotional calm",
+    "humour under threat",
+    "pride"
+  ],
+  "notes": "resigned_resilience mapped to resilience_coping for researcher silver only; expert mapping may differ."
+}

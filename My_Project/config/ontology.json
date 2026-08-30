@@ -1,0 +1,39 @@
+{
+  "ontology_id": "sabr_emotion_hierarchy_v1",
+  "alias": "SABR_AFFECT_ONTOLOGY_v1",
+  "version": "1.0.0",
+  "protocol_version": "1.3",
+  "description": "Official evaluation ontology for SABR affect classification",
+  "portal_annotation_surface": "DOMINANT_AFFECT_OPTIONS",
+  "schema_lineage": "SABR_v1.2_prototype",
+  "canonical_labels": [
+    "grief_sadness",
+    "hopelessness_despair",
+    "shock",
+    "fear_anxiety",
+    "anger_indignation",
+    "resilience_coping",
+    "hope",
+    "numbness_freeze",
+    "confusion_disorientation",
+    "exhaustion_overwhelm",
+    "devotional_resolve",
+    "protective_concern",
+    "pride",
+    "humour_under_threat",
+    "uncertainty"
+  ],
+  "coarse_groups": {
+    "grief_cluster": ["grief_sadness", "tender_sorrow"],
+    "fear_cluster": ["fear_anxiety", "shock"],
+    "anger_cluster": ["anger_indignation"],
+    "despair_cluster": ["hopelessness_despair", "despair_hopelessness"],
+    "resilience_cluster": ["resilience_coping", "resigned_resilience", "steadfast_resolve"],
+    "hope_cluster": ["hope"],
+    "numbness_cluster": ["numbness_freeze", "confusion_disorientation"]
+  },
+  "notes": {
+    "resigned_resilience": "Observed as raw/free-form label in corpus; not a canonical ontology value. Map via BAHZAD_RAW_TO_SABR_v1 or mark unresolved.",
+    "SABR_v1.2": "Schema lineage/provenance only; not the evaluation ontology."
+  }
+}
